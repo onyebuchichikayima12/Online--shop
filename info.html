@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- <meta http-equiv="refresh" content="30;https*127.0.0.1*5501/index.html"> -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>purchase page</title>
+    <link rel="structure" href="./index.html">
+    <link rel="stylesheet" href="./info.css">
+</head>
+ <body  oncontextmenu="return false">
+   <!--header-->
+   <header>
+     <h1>Payment Procedure</h1>
+   </header>
+   <!--main-->
+   <main>
+     <form method="get" action="/success.html">
+    <section class="B-info">
+      <div class="form 1">
+        <h2>Customers Identity</h2>
+       <p> Fullname*</p>
+        <input type="text" name="F name"><br>
+      </div>
+      <div class="form 2">
+       <p> Email Address*</p>
+        <input type="email" name="email" placeholder="someone@example.com" required><br>
+      </div>
+      <div class="form 3">
+       <p> Contact WhatsApp*</p>
+        <input type="text" name="contact" value="+234">
+      </div>
+    </section>
+       
+        <div class="card">
+         <h2>Card Detail</h2>
+         <p>Choose Your Bank *</p>
+         <select name="banks" placeholder="banks">
+           <option value="bank1">Access Bank</options>
+           <option value="bank2">HDFC Bank</options>
+           <option value="bank3">PNB Bank</options>
+           <option value="bank4">SBI Bank</options>
+           <option value="bank5">First Bank</options>
+           <option value="bank6">Union Bank</option>
+           <option value="bank7">UBA</option>
+           <option value="bank8">FCMB</option>
+         </select>
+         <p>Card valid date*</p>
+          <input type="date" name="expiry">
+          <p>Card Number *</p>
+          <input type="text" name="for card" placeholder="00000/00000/00000/00000">
+          <div class="delivery">
+            <h2>Home Delivery</h2>
+            
+           <p>Home Resident *</p> 
+            <input type="text" name="Home" placeholder="123 Azikiwe">
+           <p>Time*</p>
+           <input type="time" name="For time">                      
+            <p>Landmark  *</p>
+            <input type="text" name="Home" placeholder="Landmark" ><br>
+            <div  class="final">
+             <input  class="submit" type="submit" name="submit" action ="/success.html" >
+             <input class=" F reset" type="reset" name="reset" >
+          </div>
+         </div>
+
+
+        </div>
+     </form>
+   </main>
+ </body>
+</html>
